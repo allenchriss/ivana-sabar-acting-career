@@ -1,0 +1,1 @@
+Before publishing, replace YOUR-USERNAME with your actual GitHub account or organization name in index.html, sitemap.xml, robots.txt and llms.txt. Repository: ivana-sabar-acting-career. Enable Pages from main / root. Images are embedded from the official portfolio CDN; confirm permission.
